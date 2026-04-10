@@ -1,0 +1,45 @@
+/* ===start======backgroung========== */
+.grid-custom {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(168, 85, 247, 0.15) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(168, 85, 247, 0.15) 1px, transparent 1px);
+  background-size: 100px 100px;
+  animation: grid-move 20s linear infinite;
+}
+.animate-drift {
+  animation: drift-horizontal var(--duration) linear infinite;
+  animation-delay: var(--delay);
+  color: #f472b6;
+  text-shadow: 0 0 5px rgba(244, 114, 182, 0.3);
+}
+@keyframes grid-move {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 120px 120px;
+  }
+}
+@keyframes drift-horizontal {
+  0% {
+    transform: translateX(-20%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.4;
+  }
+  85% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+.animate-drift {
+  animation: drift-horizontal var(--duration) linear infinite;
+  animation-delay: var(--delay);
+}
+/* ===end======backgroung========== */

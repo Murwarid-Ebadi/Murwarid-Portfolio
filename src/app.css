@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@plugin "daisyui";
+/* @theme{
+    --color-primary:#d946ef;
+    --color-secondary:#8b5cf6;
+    --color-Glowpink:#f472b6;
+    --color-background:#0b0c15;
+    --color-transparent:rgba(255, 255, 255, 0.05);
+    --color-border:rgba(168, 85, 247, 0.2);
+    --color-heading:#f5f3ff;
+    --color-text:#d1d5db;
+    --color-lightpurple:#a78bfa;
+    --font-poppins:"Libre Baskerville", serif;
+    --font-inter: "Inter", sans-serif;
+} */

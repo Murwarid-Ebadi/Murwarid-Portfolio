@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Murwarid Ebadi Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:ital,wght@0,100..900;1,100..900&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="src/master.css">
+    <link rel="stylesheet" href="src/normalize.css">
+    <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.9.10/dist/dotlottie-wc.js" type="module"></script>
+</head>
+<body class="bg-[#020617] text-white font-sans antialiased overflow-x-hidden">
+    <!-- _____start_________backgroung_____________ -->
+    <div class="fixed inset-0 -z-50 pointer-events-none overflow-hidden">
+        <div class="absolute top-[-10%] left-[-10%] w-[70vw] h-[70vw] bg-cyan-500/20 rounded-full blur-[130px] animate-pulse">
+        </div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[70vw] h-[70vw] bg-pink-500/20 rounded-full blur-[130px] animate-pulse" style="animation-duration: 8s;"></div>
+        <div class="absolute inset-0 grid-custom"></div>
+        <div class="absolute inset-0 flex flex-col justify-around py-20 opacity-40">
+            <div class="animate-drift text-[12px] font-mono text-cyan-400/60 whitespace-nowrap" style="--duration: 25s; --delay: 0s;">
+                &lt;div class="flex items-center justify-between"&gt; const [isLoaded, setLoaded] = useState(false);
+                useEffect(() => { ... });
+            </div>
+            <div class="animate-drift text-[12px] font-mono text-pink-400/60 whitespace-nowrap" style="--duration: 30s; --delay: -5s;">
+                @media (min-width: 1024px) { display: grid; grid-template-columns: 1fr 1fr; } import { motion } from
+                'framer-motion';
+            </div>
+            <div class="animate-drift text-[12px] font-mono text-purple-400/60 whitespace-nowrap"
+                style="--duration: 22s; --delay: -12s;">
+                npm install tailwindcss lucide-react; git commit -m "feat: setup portfolio background";
+                console.log("Frontend initialized");
+            </div>
+            <div class="animate-drift text-[12px] font-mono text-cyan-300/60 whitespace-nowrap"style="--duration: 28s; --delay: -8s;">
+                &lt;section id="hero"&gt; backdrop-filter: blur(12px); transform: transition-all 0.5s ease; export
+                default function App();
+            </div>
+            <div class="animate-drift text-[12px] font-mono text-pink-300/60 whitespace-nowrap hidden md:block" style="--duration: 35s; --delay: -15s;">
+                await fetch('https://github.com'); &lt;img src="./assets/logo.svg" alt="Portfolio" /&gt;
+            </div>
+        </div>
+        <div class="absolute top-1/4 -right-20 w-[60vw] h-[60vw] bg-fuchsia-500/15 rounded-full blur-[130px] animate-pulse" style="animation-duration: 10s;"></div>
+    </div>
+    <!-- _____end_________backgroung_____________ -->
+     <main class="relative z-10 min-h-screen">
+        <!-- ======= NAVIGATION ======= -->
+        <nav class="fixed top-0 left-0 w-full h-24 z-50 flex items-center justify-between px-6 md:px-12 backdrop-blur-md bg-white/[0.02] border-b border-white/5">
+            <!-- LOGO -->
+            <a href="#" class=" groupflex items-center cursor-pointer select-none">
+                <span class="font-black text-4xl md:text-5xl tracking-tighter uppercase italic text-transparent bg-clip-text bg-gradient-to-r from-fuchsia-400 via-white to-purple-400  drop-shadow-[0-0-20px-rgba(217,70,239,0.6)]">
+                    ME
+                </span>
+                <i class="bi bi-code-slash text-3xl md:text-4xl ml-2 text-fuchsia-400"></i>
+            </a>
+            <!--end___ LOGO -->
+            <!--DESKTOP MENU -->
+            <ul
+                class="hidden lg:flex items-center gap-10 font-bold tracking-[0.2em] uppercase text-[11px] text-slate-300 list-none">
+                <li><a href="#" class="hover:text-fuchsia-400 transition-all">Home</a></li>
+                <li><a href="#projects" class="hover:text-fuchsia-400 transition-all">Projects</a></li>
+                <li><a href="#about" class="hover:text-fuchsia-400 transition-all">About</a></li>
+                <li>
+                    <a href="#contact" class="px-8 py-2.5 bg-fuchsia-600/10 border border-fuchsia-500/40 rounded-xl text-fuchsia-300 hover:bg-fuchsia-500 hover:text-white transition-all shadow-[0_0_15px_rgba(217,70,239,0.1)]">
+                        Contact
+                    </a>
+                </li>
+            </ul>
+            <!-- end____DESKTOP MENU -->
+            <!-- MOBILE LIST BUTTON-->
+            <button id="menu-btn" class="lg:hidden relative z-50 flex flex-col gap-1.5 p-2 focus:outline-none group">
+                <span class="w-8 h-1 bg-fuchsia-400 rounded-full transition-all"></span>
+                <span class="w-8 h-1 bg-white rounded-full transition-all"></span>
+                <span class="w-5 h-1 bg-purple-500 rounded-full self-end transition-all"></span>
+            </button>
+        </nav>
+        <!-- END MOBILE LIST BUTTON-->
+        <!-- MOBILE MENU -->
+        <div id="mobile-menu" class="fixed inset-y-0 right-0 w-[85%] sm:w-[380px] z-50 transform translate-x-full transition-transform duration-500 ease-in-out pointer-events-none">
+            <div class="absolute inset-0 bg-white/[0.01] backdrop-blur-[50px] border-l border-white/10 shadow-2xl pointer-events-auto">
+                <button id="close-btn" class="absolute top-10 right-8 text-4xl text-fuchsia-400 hover:rotate-90 transition-all duration-300">
+                    <i class="bi bi-x-lg"></i>
+                </button>
+                <ul class="h-full flex flex-col items-start justify-center px-10 gap-8 list-none">
+                    <li class="w-full">
+                        <a href="#" class="mobile-link group flex items-center gap-4">
+                            <span class="text-[10px] text-fuchsia-500/50 font-mono italic">01</span>
+                            <span class="text-4xl font-black italic tracking-tighter text-white group-hover:text-fuchsia-400 transition-all">HOME</span>
+                        </a>
+                    </li>
+                    <li class="w-full">
+                        <a href="#projects" class="mobile-link group flex items-center gap-4">
+                            <span class="text-[10px] text-fuchsia-500/50 font-mono italic">02</span>
+                            <span class="text-4xl font-black italic tracking-tighter text-white group-hover:text-fuchsia-400 transition-all">PROJECTS</span>
+                        </a>
+                    </li>
+                    <li class="w-full">
+                        <a href="#about" class="mobile-link group flex items-center gap-4">
+                            <span class="text-[10px] text-fuchsia-500/50 font-mono italic">03</span>
+                            <span class="text-4xl font-black italic tracking-tighter text-white group-hover:text-fuchsia-400 transition-all">ABOUT</span>
+                        </a>
+                    </li>
+                    <li class="w-full mt-6">
+                        <a href="#contact" class="mobile-link block w-full py-4 bg-gradient-to-r from-fuchsia-600 to-purple-600 rounded-2xl font-black italic text-white text-center shadow-[0_0_30px_rgba(192,38,211,0.3)]">
+                            Get in Touch
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!--END MOBILE MENU -->
+        <!-- HOME_SECTION -->
+        <section class="flex flex-col lg:flex-row items-center justify-between min-h-screen px-8 md:px-20 py-32 gap-12">
+            <!--LEFT_PART_OF_SECTION -->
+            <div class="flex-1 text-center lg:text-left order-2 lg:order-1">
+                <h2
+                    class="text-fuchsia-400 font-mono tracking-widest uppercase mb-4 text-sm md:text-base animate-pulse">
+                    Front-End Developer
+                </h2>
+                <h1 class="text-5xl md:text-8xl font-black tracking-tighter mb-6 leading-tight">
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-fuchsia-400 via-white to-purple-400 drop-shadow-[0_0_20px_rgba(217,70,239,0.3)]">
+                        MURWARID EBADI
+                    </span>
+                </h1>
+                <p class="max-w-xl text-slate-300 text-lg md:text-xl font-light leading-relaxed mb-10 mx-auto lg:mx-0">
+                    Turning ideas into <span class="text-white font-medium">interactive digital experirnces</span>.
+                    As an Afghan girl in tech, I transform challenges into opportunities through clean, functional code.
+                </p>
+
+                <div class="flex flex-wrap justify-center lg:justify-start gap-5">
+                    <a href="#projects" class="px-10 py-4 bg-gradient-to-r from-fuchsia-600 to-purple-600 rounded-2xl font-bold text-white shadow-[0_0_20px_rgba(192,38,211,0.3)] hover:scale-105 transition-all">
+                        Explore Work
+                    </a>
+                    <a href="#contact" class="px-10 py-4 bg-white/5 border border-white/10 backdrop-blur-md rounded-2xl font-bold text-slate-200 hover:bg-white/10 transition-all">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+          <!--END_LEFT_PART_OF_SECTION -->
+            <!-- _____right_part_of_section_______  -->
+            <div class="flex-1 flex justify-center items-center order-1 lg:order-2 relative">
+
+                <div class="absolute w-[300px] h-[300px] bg-fuchsia-500/20 rounded-full blur-[100px] animate-pulse">
+                </div>
+                <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-[40px] overflow-hidden border-2 border-white/10 backdrop-blur-xl p-2 bg-white/5 shadow-2xl rotate-3 hover:rotate-0 transition-all duration-500 group">
+                 <dotlottie-wc src="https://lottie.host/88c0116a-078f-452e-9960-40542264d2d1/2xsXV5ljoV.lottie" style="width: 300px;height: 300px" autoplay loop></dotlottie-wc>
+                
+                </div>
+                <div class="absolute -top-5 -left-5 w-12 h-12 bg-purple-500/30 rounded-full blur-xl animate-bounce">
+                </div>
+                <div class="absolute -bottom-5 -right-5 w-16 h-16 bg-fuchsia-500/20 rounded-full blur-xl animate-pulse">
+                </div>
+            </div>
+            <!-- ___end__right_part_of_section_______  -->
+        </section>
+        <!--END_HOME_SECTION -->
+        <!-- PROJECTS__SECTION -->
+        <section id="projects" class="py-32 px-8 md:px-20 relative">
+            <!--PROJECTS_Header -->
+            <div class="mb-20 text-center lg:text-left">
+                <h2 class="text-fuchsia-500 font-mono tracking-[0.3em] uppercase text-sm mb-2">My Portfolio</h2>
+                <h3 class="text-5xl md:text-7xl font-black tracking-tighter text-white">FRONT-END WORK</h3>
+                <span class="h-1 w-20 bg-gradient-to-r block from-fuchsia-600 to-transparent mt-4 mx-auto lg:mx-0"></span>
+            </div>
+            <!-- _______GRID_PROJECTS__________ -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <!-- GRID_Card 1 -->
+                <div class="group relative bg-white/[0.02] backdrop-blur-2xl border border-white/10 rounded-[35px] overflow-hidden hover:border-fuchsia-500/40 transition-all duration-500 shadow-2xl">
+                    <div class="h-56 bg-white/5 relative overflow-hidden">
+                        <img src="src/images/bd5c45d4f65ec7e6e8a09d7aee2f1f01.jpg" alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700">
+                    </div>
+
+                    <div class="p-8 relative z-20">
+                        <div class="flex gap-3 mb-5">
+                            <span class="text-[10px] font-bold text-fuchsia-400 uppercase tracking-widest bg-fuchsia-500/10 px-3 py-1 rounded-lg">HTML/CSS</span>
+                            <span class="text-[10px] font-bold text-purple-400 uppercase tracking-widest bg-purple-500/10 px-3 py-1 rounded-lg">JavaScript</span>
+                        </div>
+
+                        <h4 class="text-2xl font-bold text-white mb-3 tracking-tight">Modern Analytics Dashboard</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-8">A high-performance admin panel featuring real-time data visualization, interactive charts, and a fully responsive dark-mode interface.</p>
+                        <!-- Action Links -->
+                        <div class="flex items-center gap-6">
+                            <a href="#" class="text-white text-sm font-bold flex items-center gap-2 hover:text-fuchsia-400 transition-colors">
+                                Live Demo <i class="bi bi-arrow-right-short text-xl"></i>
+                            </a>
+                            <a href="#" class="text-slate-500 hover:text-white transition-all text-xl"><i
+                                    class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- GRID_Card 2 -->
+                <div class="group relative backdrop-blur-2xl border border-white/10 rounded-[35px] overflow-hidden hover:border-fuchsia-500/40 transition-all duration-500 shadow-2xl">
+                    <div class="h-56 relative overflow-hidden">
+                        <img src="src/images/e85055f2866590bbd42562d44898c5c0.jpg" alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700">
+                    </div>
+
+                    <div class="p-8 relative z-20">
+                        <div class="flex gap-3 mb-5">
+                            <span class="text-[10px] font-bold text-fuchsia-400 uppercase tracking-widest bg-fuchsia-500/10 px-3 py-1 rounded-lg">HTML/CSS</span>
+                            <span class="text-[10px] font-bold text-purple-400 uppercase tracking-widest bg-purple-500/10 px-3 py-1 rounded-lg">JavaScript</span>
+                        </div>
+
+                        <h4 class="text-2xl font-bold text-white mb-3 tracking-tight"> Luxury E-commerce Storefront</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-8">A premium shopping experience with dynamic product filtering, seamless cart management, and optimized checkout flow.</p>
+                        <!-- Action Links -->
+                        <div class="flex items-center gap-6">
+                            <a href="#" class="text-white text-sm font-bold flex items-center gap-2 hover:text-fuchsia-400 transition-colors">
+                                Live Demo <i class="bi bi-arrow-right-short text-xl"></i>
+                            </a>
+                            <a href="#" class="text-slate-500 hover:text-white transition-all text-xl"><i
+                                    class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- GRID_Card 3 -->
+                <div class="group relative backdrop-blur-2xl border border-white/10 rounded-[35px] overflow-hidden hover:border-fuchsia-500/40 transition-all duration-500 shadow-2xl">
+                    <div class="h-56 bg-white/5 relative overflow-hidden">
+                        <img src="src/images/bb2358627dd015603ddea9b3b73c0076.jpg" alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700">
+                    </div>
+
+                    <div class="p-8 relative z-20">
+                        <div class="flex gap-3 mb-5">
+                            <span class="text-[10px] font-bold text-fuchsia-400 uppercase tracking-widest bg-fuchsia-500/10 px-3 py-1 rounded-lg">HTML/CSS</span>
+                            <span class="text-[10px] font-bold text-purple-400 uppercase tracking-widest bg-purple-500/10 px-3 py-1 rounded-lg">JavaScript</span>
+                        </div>
+
+                        <h4 class="text-2xl font-bold text-white mb-3 tracking-tight"> SaaS Landing Page </h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-8"> A conversion-focused landing page with smooth scroll animations, high-fidelity UI components, and mobile-first architecture.</p>
+                        <!-- Action Links -->
+                        <div class="flex items-center gap-6">
+                            <a href="#" class="text-white text-sm font-bold flex items-center gap-2 hover:text-fuchsia-400 transition-colors">
+                                Live Demo <i class="bi bi-arrow-right-short text-xl"></i>
+                            </a>
+                            <a href="#" class="text-slate-500 hover:text-white transition-all text-xl"><i
+                                    class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- GRID_Card 4-->
+                <div class="group relative bg-white/[0.02] backdrop-blur-2xl border border-white/10 rounded-[35px] overflow-hidden hover:border-fuchsia-500/40 transition-all duration-500 shadow-2xl">
+                    <div class="h-56 bg-white/5 relative overflow-hidden">
+                        <img src="src/images/76738a3cce94f472c46f3d83aa739e63.jpg" alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700">
+                    </div>
+
+                    <div class="p-8 relative z-20">
+                        <div class="flex gap-3 mb-5">
+                            <span class="text-[10px] font-bold text-fuchsia-400 uppercase tracking-widest bg-fuchsia-500/10 px-3 py-1 rounded-lg">HTML/CSS</span>
+                            <span class="text-[10px] font-bold text-purple-400 uppercase tracking-widest bg-purple-500/10 px-3 py-1 rounded-lg">JavaScript</span>
+                        </div>
+
+                        <h4 class="text-2xl font-bold text-white mb-3 tracking-tight">AI Image Generator Hub</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-8">An interactive web application integrating OpenAI APIs to generate and curate digital art with a sleek, minimalist user interface.</p>
+                        <!-- Action Links -->
+                        <div class="flex items-center gap-6">
+                            <a href="#" class="text-white text-sm font-bold flex items-center gap-2 hover:text-fuchsia-400 transition-colors">
+                                Live Demo <i class="bi bi-arrow-right-short text-xl"></i>
+                            </a>
+                            <a href="#" class="text-slate-500 hover:text-white transition-all text-xl"><i
+                                    class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- GRID_Card 5 -->
+                <div class="group relative bg-white/[0.02] backdrop-blur-2xl border border-white/10 rounded-[35px] overflow-hidden hover:border-fuchsia-500/40 transition-all duration-500 shadow-2xl">
+                    <div class="h-56 bg-white/5 relative overflow-hidden">
+                        <img src="src/images/ffc5af6204f228a8729ab670379de54d.jpg" alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700">
+                    </div>
+
+                    <div class="p-8 relative z-20">
+                        <div class="flex gap-3 mb-5">
+                            <span class="text-[10px] font-bold text-fuchsia-400 uppercase tracking-widest bg-fuchsia-500/10 px-3 py-1 rounded-lg">HTML/CSS</span>
+                            <span class="text-[10px] font-bold text-purple-400 uppercase tracking-widest bg-purple-500/10 px-3 py-1 rounded-lg">JavaScript</span>
+                        </div>
+
+                        <h4 class="text-2xl font-bold text-white mb-3 tracking-tight">Task Management System</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-8">A collaborative productivity tool featuring drag-and-drop functionality, real-time updates, and advanced user authentication.</p>
+                        <!-- Action Links -->
+                        <div class="flex items-center gap-6">
+                            <a href="#" class="text-white text-sm font-bold flex items-center gap-2 hover:text-fuchsia-400 transition-colors">
+                                Live Demo <i class="bi bi-arrow-right-short text-xl"></i>
+                            </a>
+                            <a href="#" class="text-slate-500 hover:text-white transition-all text-xl"><i
+                                    class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- GRID_Card 6-->
+                <div class="group relative backdrop-blur-2xl border border-white/10 rounded-[35px] overflow-hidden hover:border-fuchsia-500/40 transition-all duration-500 shadow-2xl">
+                    <div class="h-56 bg-white/5 relative overflow-hidden">
+                        <img src="src/images/cc3612c3fb45d26f9845d1cb9059caa4.jpg" alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700">
+                    </div>
+
+                    <div class="p-8 relative z-20">
+                        <div class="flex gap-3 mb-5">
+                            <span class="text-[10px] font-bold text-fuchsia-400 uppercase tracking-widest bg-fuchsia-500/10 px-3 py-1 rounded-lg">HTML/CSS</span>
+                            <span class="text-[10px] font-bold text-purple-400 uppercase tracking-widest bg-purple-500/10 px-3 py-1 rounded-lg">JavaScript</span>
+                        </div>
+
+                        <h4 class="text-2xl font-bold text-white mb-3 tracking-tight">Interactive 3D Portfolio</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-8">An immersive personal branding site using 3D elements and advanced CSS grid layouts to showcase creative development skills.</p>
+                        <!-- Action Links -->
+                        <div class="flex items-center gap-6">
+                            <a href="#" class="text-white text-sm font-bold flex items-center gap-2 hover:text-fuchsia-400 transition-colors">
+                                Live Demo <i class="bi bi-arrow-right-short text-xl"></i>
+                            </a>
+                            <a href="#" class="text-slate-500 hover:text-white transition-all text-xl"><i
+                                    class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ______END__PROJECTS______ -->
+        <!-- ______ABOUT_SECTION______   -->
+        <section id="about" class="py-32 px-8 md:px-20 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-start gap-20">
+                <!-- --LEFT_PART_OF_ABOUT-- -->
+                <div class="w-full lg:w-1/3 space-y-6 order-2 lg:order-1">
+                    <!-- MY_EDUCATION -->
+                    <div
+                        class="p-6 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-xl hover:border-fuchsia-500/50 transition-all">
+                        <h4 class="text-fuchsia-400 font-bold mb-2 flex items-center gap-2">
+                            <i class="bi bi-mortarboard-fill"></i> Education
+                        </h4>
+                        <p class="text-sm text-slate-300">Software Engineering Student, Currently enrolled in professional courses and building practical skills .</p>
+                    </div>
+
+                    <!-- My_Loaction -->
+                    <div
+                        class="p-6 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-xl hover:border-purple-500/50 transition-all">
+                        <h4 class="text-purple-400 font-bold mb-2 flex items-center gap-2">
+                            <i class="bi bi-geo-alt-fill"></i> Location
+                        </h4>
+                        <p class="text-sm text-slate-300">Based in 🇦🇫 Afghanistan – Coding globally from the heart of
+                            Asia.</p>
+                    </div>
+
+                    <!-- Languages -->
+                    <div class="p-6 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-xl">
+                        <h4 class="text-pink-400 font-bold mb-2 flex items-center gap-2">
+                            <i class="bi bi-translate"></i> Languages
+                        </h4>
+                        <p class="text-sm text-slate-300">Persian (Native), English , Code (Universal).
+                        </p>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-2/3 space-y-8 order-1 lg:order-2 text-left">
+                    <div class="space-y-2">
+                        <h2 class="text-fuchsia-500 font-mono tracking-[0.3em] uppercase text-sm">Beyond the Code</h2>
+                        <h3 class="text-5xl md:text-7xl font-black tracking-tighter text-white uppercase italic">
+                            Murwarid <span
+                                class="text-transparent bg-clip-text bg-gradient-to-r from-white to-fuchsia-500">Ebadi</span>
+                        </h3>
+                    </div>
+
+                    <div class="space-y-6 text-slate-300 text-lg leading-relaxed font-light">
+                        <p>
+                            I am a girl who believes that <span class="text-white font-bold">Persistence</span> is the
+                            ultimate superpower. Living in Afghanistan, my journey in technology is more than just a
+                            career choice—it is my form of <span class="text-fuchsia-400">courage and expression</span>.
+                        </p>
+
+                        <p
+                            class="text-2xl font-black italic text-white/90 border-l-4 border-fuchsia-600 pl-6 py-4 bg-fuchsia-500/5 rounded-r-2xl shadow-xl">
+                            "My dream is to show the world that brilliance has no borders and that Afghan girls can lead
+                            the next digital revolution."
+                        </p>
+
+                        <p>
+                            When I'm not writing <span class="text-purple-300">HTML/CSS</span> or debugging <span
+                                class="text-pink-300">JavaScript</span>, I’m dreaming of building platforms that empower
+                            other girls to find their light through technology. I don't just build websites; I build
+                            bridges from today’s challenges to tomorrow’s dreams.
+                        </p>
+                    </div>
+                    <div class="pt-8">
+                        <a href="#contact" class="px-10 py-4 bg-white/5 border border-white/10 hover:bg-fuchsia-600 hover:text-white transition-all rounded-2xl font-bold inline-block backdrop-blur-md">
+                            Let's Connect & Collaborate
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- __END___ABOUT_SECTION______   -->
+        <!-- _______SKILLS_ SECTION_______  -->
+        <section id="skills" class="py-32 px-8 md:px-20 relative">
+            <div class="max-w-7xl mx-auto">
+                <div class="mb-20 text-center lg:text-left">
+                    <h2 class="text-fuchsia-500 font-mono tracking-[0.3em] uppercase text-sm mb-2">My Toolbox</h2>
+                    <h3 class="text-5xl md:text-7xl font-black tracking-tighter text-white uppercase italic">TECHNICAL
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-fuchsia-400 to-purple-500 text-glow">STACK</span>
+                    </h3>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-start">
+                    <div class="space-y-10">
+                        <!-- HTML5 -->
+                        <div class="space-y-3 group">
+                            <div class="flex justify-between items-end px-1">
+                                <span
+                                    class="text-lg font-bold text-slate-200 tracking-widest group-hover:text-fuchsia-400 transition-colors uppercase">HTML5
+                                    Structure</span>
+                                <span class="text-fuchsia-500 font-mono font-bold text-xl">85%</span>
+                            </div>
+                            <div class="h-2 w-full bg-white/5 rounded-full border border-white/5 overflow-hidden">
+                                <div
+                                    class="h-full bg-gradient-to-r from-fuchsia-600 to-purple-600 rounded-full shadow-[0_0_12px_rgba(217,70,239,0.4)] w-[85%]">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CSS3 & Tailwind -->
+                        <div class="space-y-3 group">
+                            <div class="flex justify-between items-end px-1">
+                                <span
+                                    class="text-lg font-bold text-slate-200 tracking-widest group-hover:text-purple-400 transition-colors uppercase">CSS3
+                                    / Tailwind CSS</span>
+                                <span class="text-purple-500 font-mono font-bold text-xl">75%</span>
+                            </div>
+                            <div class="h-2 w-full bg-white/5 rounded-full border border-white/5 overflow-hidden">
+                                <div
+                                    class="h-full bg-gradient-to-r from-purple-600 to-fuchsia-600 rounded-full shadow-[0_0_12px_rgba(168,85,247,0.4)] w-[75%]">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- JavaScript -->
+                        <div class="space-y-3 group">
+                            <div class="flex justify-between items-end px-1">
+                                <span
+                                    class="text-lg font-bold text-slate-200 tracking-widest group-hover:text-fuchsia-400 transition-colors uppercase">JavaScript
+                                    (Learning)</span>
+                                <span class="text-fuchsia-500 font-mono font-bold text-xl">10%</span>
+                            </div>
+                            <div class="h-2 w-full bg-white/5 rounded-full border border-white/5 overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-fuchsia-600 to-purple-600 rounded-full shadow-[0_0_12px_rgba(217,70,239,0.4)] w-[10%]">
+                                </div>
+                            </div>
+                            <p class="text-[11px] text-fuchsia-400/80 italic mt-2 flex items-center gap-2">
+                                <span class="animate-pulse">●</span> Currently mastering the fundamentals and syntax...
+                            </p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div
+                            class="p-8 bg-white/[0.03] border border-white/10 backdrop-blur-xl rounded-[28px] hover:bg-fuchsia-500/5 transition-all group">
+                            <i
+                                class="bi bi-git text-3xl text-fuchsia-400 mb-4 block group-hover:scale-110 transition-transform"></i>
+                            <h4 class="font-bold text-white mb-2 uppercase tracking-tighter">Git & GitHub</h4>
+                            <p class="text-xs text-slate-400">Version control and collaboration basics.</p>
+                        </div>
+                        <div
+                            class="p-8 bg-white/[0.03] border border-white/10 backdrop-blur-xl rounded-[28px] hover:bg-purple-500/5 transition-all group">
+                            <i
+                                class="bi bi-phone text-3xl text-purple-400 mb-4 block group-hover:scale-110 transition-transform"></i>
+                            <h4 class="font-bold text-white mb-2 uppercase tracking-tighter">Responsive</h4>
+                            <p class="text-xs text-slate-400">Optimizing layouts for mobile and desktop.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- __End___SKILLS_ SECTION_______  -->
+        <!--_____CONTACT__SECTION______  -->
+        <section id="contact" class="py-32 px-8 md:px-20 relative">
+            <div class="max-w-7xl mx-auto">
+                <!-- Header -->
+                <div class="mb-20 text-center lg:text-left">
+                    <h2 class="text-fuchsia-500 font-mono tracking-[0.3em] uppercase text-sm mb-2">Get In Touch</h2>
+                    <h3 class="text-5xl md:text-7xl font-black tracking-tighter text-white uppercase italic">CONTACT
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-fuchsia-400 to-purple-500">ME</span>
+                    </h3>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+
+                    <div class="space-y-12">
+                        <div class="space-y-6 text-slate-300 text-lg">
+                            <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part
+                                of your visions.</p>
+
+                            <div class="flex items-center gap-6 group cursor-pointer">
+                                <div class="w-14 h-14 rounded-2xl bg-fuchsia-500/10 border border-fuchsia-500/30 flex items-center justify-center text-fuchsia-400 group-hover:bg-fuchsia-500 group-hover:text-white transition-all shadow-lg">
+                                    <i class="bi bi-envelope-fill text-2xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-mono uppercase text-slate-500">Email Me</p>
+                                    <p class="text-white font-bold tracking-wider">ebadimurwarid@gmail.com</p>
+                                </div>
+                            </div>
+
+                            <div class="pt-8">
+                                <p class="text-xs font-mono uppercase text-slate-500 mb-6">Find me on</p>
+                                <div class="flex gap-4">
+                                    <a href="#"
+                                        class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-xl text-slate-300 hover:text-fuchsia-400 hover:border-fuchsia-500/50 hover:-translate-y-1 transition-all"><i
+                                            class="bi bi-github"></i></a>
+                                    <a href="#"
+                                        class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-xl text-slate-300 hover:text-blue-400 hover:border-blue-500/50 hover:-translate-y-1 transition-all"><i
+                                            class="bi bi-linkedin"></i></a>
+                                    <a href="#"
+                                        class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-xl text-slate-300 hover:text-pink-400 hover:border-pink-500/50 hover:-translate-y-1 transition-all"><i
+                                            class="bi bi-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="p-8 md:p-10 rounded-[35px] bg-white/[0.02] border border-white/10 backdrop-blur-2xl space-y-6 shadow-2xl">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="text-[10px] font-mono uppercase text-fuchsia-400 ml-2">Name</label>
+                                <input type="text" placeholder="Your Name"
+                                    class="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 text-white focus:outline-none focus:border-fuchsia-500/50 transition-all">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-[10px] font-mono uppercase text-fuchsia-400 ml-2">Email</label>
+                                <input type="email" placeholder="Email Address"
+                                    class="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 text-white focus:outline-none focus:border-fuchsia-500/50 transition-all">
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] font-mono uppercase text-fuchsia-400 ml-2">Message</label>
+                            <textarea rows="5" placeholder="How can I help you?"
+                                class="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 text-white focus:outline-none focus:border-fuchsia-500/50 transition-all"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full py-5 bg-gradient-to-r from-fuchsia-600 to-purple-600 rounded-2xl font-black italic text-white shadow-[0_0_20px_rgba(192,38,211,0.3)] hover:shadow-[0_0_35px_rgba(192,38,211,0.5)] transition-all active:scale-95">
+                            SEND MESSAGE
+                        </button>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+        <footer class="py-12 border-t border-white/5 text-center">
+            <p class="text-slate-500 text-xs tracking-[0.4em] uppercase">
+                Designed & Built by Murwarid Ebadi 
+            </p>
+        </footer>
+        <!--__End___CONTACT__SECTION______  -->
+    </main>
+     <script src="src/main.js"></script>
+</body>
+</html>
